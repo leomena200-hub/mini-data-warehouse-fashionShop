@@ -1,0 +1,20 @@
+# Entorno virtual
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de base de datos
+*.sql
+*.db
+
+# Configuraciones locales
+.env
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+
+# Dashboard temporal
+.streamlit/
